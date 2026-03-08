@@ -15,22 +15,6 @@ I am a passionate developer focusing on building scalable **Backend** systems an
 | **DevOps** | ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white)|
 
 ---
-
-### 🌟 Featured Projects
-
-#### 🚕 [Crab - Ride Hailing Application](https://github.com/your-username/crab-project)
-* **Architecture:** Microservices with Spring Boot & Docker.
-* **Key Features:** Real-time data streaming using **Apache Kafka**, mobile app built with **Flutter**.
-* **Tech:** Java, Spring Cloud, Kafka, MySQL, Flutter, Docker.
-
-#### 📰 [News Website Platform](https://github.com/your-username/news-platform)
-* **Description:** A full-stack news platform with a robust CMS and responsive UI.
-* **Tech:** Spring Boot, React, Spring Data JPA, MySQL.
-
-#### 💳 [VNPay Integration Module](https://github.com/your-username/vnpay-integration)
-* **Description:** Successfully implemented payment gateway integration, including checksum security and Refund API handling.
----
-
 ## Contact
 
 If you would like to collaborate, discuss projects, or connect professionally, feel free to reach out.
