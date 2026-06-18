@@ -1,7 +1,7 @@
 # 👋 Hi, I'm An!
 
 ### Current
-I am a passionate developer focusing on building scalable **Backend** systems and modern **Microservices** architectures. Currently, I'm looking for an internship opportunity to contribute my skills in Java/Spring Boot and React to real-world projects.
+I am a passionate developer focusing on building scalable **Backend** systems and modern **Microservices** architectures. Currently, I'm looking for opportunity to contribute my skills to real-world projects.
 
 ---
 
